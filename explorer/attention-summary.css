@@ -1,0 +1,10 @@
+.attention-statistics { border: 1px solid var(--line); border-radius: 10px; background: #f8fbfe; padding: .85rem 1rem; }
+.attention-statistics h3 { font-size: 1rem; }
+.attention-stat-note { color: var(--muted); font-size: .8rem; margin-top: .25rem; }
+.attention-stat-group { margin-top: .65rem; }
+.attention-stat-scope { color: var(--muted); font-size: .76rem; margin-bottom: .3rem; }
+.attention-stat-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: .35rem .65rem; }
+.attention-stat-row { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; padding: .4rem .55rem; border: 1px solid #e1e8f0; border-radius: 5px; background: white; text-align: left; font-size: .77rem; color: var(--ink); }
+.attention-stat-row:hover { background: #edf5fc; }
+.attention-stat-row strong, .attention-stat-row span { overflow-wrap: anywhere; }
+.attention-stat-row span { color: var(--muted); }
